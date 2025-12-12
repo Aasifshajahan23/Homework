@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Blog</title>
+    <style><link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+        .blog-post {
+        width: 60%;
+        margin: 30px auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        background: #fafafa;
+        font-family: Arial, sans-serif;
+    }
+    .blog-post p::first-line {
+        font-weight: bold;}
+
+         .blog-post p::first-letter {
+        font-size: 40px;
+        color: #d9534f;
+        float: left;
+        margin-right: 5px;
+        line-height: 1;
+    }
+    blockquote {
+        margin: 20px 0;
+        padding: 10px 20px;
+        background: #eee;
+        border-left: 5px solid #999;
+        font-style: italic;
+        position: relative;}
+
+         blockquote::before {
+        content: "“";
+        font-size: 40px;
+        color: #999;
+        position: absolute;
+        left: 10px;
+        top: -10px;
+    }
+    a:link {
+        color: blue;
+        text-decoration: none;
+    }
+
+    a:visited {
+        color: purple;
+    }
+
+    a:hover {
+        color: red;
+        text-decoration: underline;
+    }
+     .headers {
+        display: flex;
+        gap: 20px;
+    }
+     h4 + h4 {
+        color: #d9534f;
+        text-decoration: underline;
+    }
+    </style>
+</head>
+<body>
+   <div class="blog-post">
+    <h2>My First Blog Post</h2>
+    <p><strong>Author:</strong> Aasif</p>
+<p>The future of technology is shaping up to be a seamless blend of intelligence, automation, and human-centered design, where innovations like quantum computing, advanced AI companions, brain–computer interfaces, and fully autonomous transportation redefine how we live and work. As smart cities become more adaptive and sustainable, everyday environments will anticipate our needs, while breakthroughs in biotechnology and personalized medicine promise longer, healthier lives. Holographic communication, immersive mixed‑reality worlds, and hyper-connected devices will blur the line between physical and digital spaces, creating experiences that feel almost magical. Though these advancements bring challenges around ethics and privacy, the potential for a more efficient, creative, and interconnected world makes the future of technology an exciting frontier.Check out my <a href="#">latest article</a> for more insights.</p>
+
+ <blockquote>
+        This is an inspirational quote inside the blog post.
+    </blockquote>
+
+     <div class="headers">
+        <h4>Aasif shajahan</h4>
+        <h4>Aasif</h4>
+    </div>
+
+</body>
+</html>
